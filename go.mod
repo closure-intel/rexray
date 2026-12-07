@@ -1,6 +1,6 @@
 module github.com/rexray/rexray
 
-go 1.26.0
+go 1.26.11
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.18.0
@@ -39,8 +39,8 @@ require (
 	github.com/thecodeteam/goioc v0.2.0
 	github.com/thecodeteam/goisilon v1.7.0
 	github.com/thecodeteam/goscaleio v0.1.1-0.20171027002729-35ca2e98889a
-	golang.org/x/crypto v0.55.0
-	golang.org/x/net v0.58.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.63.0
 	golang.org/x/oauth2 v0.36.0
 	google.golang.org/api v0.264.0
 	google.golang.org/grpc v1.83.2
@@ -101,9 +101,9 @@ require (
 	go.uber.org/atomic v1.9.0 // indirect
 	go.uber.org/multierr v1.9.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/term v0.45.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	google.golang.org/grpc/examples v0.0.0-20250626193611-dd718e42f445 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
