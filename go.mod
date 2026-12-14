@@ -1,6 +1,6 @@
 module github.com/rexray/rexray
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.18.0
@@ -15,7 +15,7 @@ require (
 	github.com/akutz/gotil v0.1.0
 	github.com/akutz/gournal v0.5.0
 	github.com/appropriate/go-virtualboxclient v0.0.0-00010101000000-000000000000
-	github.com/aws/aws-sdk-go v1.55.7
+	github.com/aws/aws-sdk-go v1.55.8
 	github.com/cesanta/ucl v0.0.0-20150604132806-97c016fce90e
 	github.com/cesanta/validate-json v0.0.0-20150603122804-2f16017c76fc
 	github.com/digitalocean/godo v1.2.0
@@ -28,7 +28,7 @@ require (
 	github.com/onsi/gomega v1.37.0
 	github.com/rubiojr/go-vhd v0.0.0-00010101000000-000000000000
 	github.com/sirupsen/logrus v1.9.3
-	github.com/soheilhy/cmux v0.1.3
+	github.com/soheilhy/cmux v0.1.5
 	github.com/spf13/cobra v0.0.0-20170905172051-b78744579491
 	github.com/spf13/pflag v1.0.6
 	github.com/stretchr/testify v1.12.1
@@ -43,14 +43,14 @@ require (
 	golang.org/x/net v0.63.0
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.264.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
 	cloud.google.com/go/auth v0.18.2 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.2.8 // indirect
-	cloud.google.com/go/compute/metadata v0.9.0 // indirect
+	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	github.com/Azure/azure-sdk-for-go/sdk/internal v1.11.1 // indirect
 	github.com/Azure/go-autorest v14.2.0+incompatible // indirect
 	github.com/Azure/go-autorest/autorest/adal v0.9.22 // indirect
@@ -104,7 +104,7 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
 	google.golang.org/grpc/examples v0.0.0-20250626193611-dd718e42f445 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/airbrake/gobrake.v2 v2.0.9 // indirect
